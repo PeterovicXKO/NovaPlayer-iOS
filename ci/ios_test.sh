@@ -106,8 +106,9 @@ launch -demoServer "$SERVER" -screen player -liveFormat ts
 wait_status "$PLAYING" 90 || fail "Live (MPEG-TS) spielt nicht: $(status "d['player']")"
 note "Live MPEG-TS: $(status "(d['player'].get('title'), round(d['player'].get('position',0),1))")"
 shot live_ts
-sleep 5
-shot live_ts_ohne_bedienung
+launch -demoServer "$SERVER" -screen player -liveFormat ts -keepControls YES
+wait_status "$PLAYING" 90 || fail "Live mit Bedienung spielt nicht"
+shot live_ts_bedienung
 
 launch -demoServer "$SERVER" -screen player -liveFormat m3u8
 wait_status "$PLAYING" 90 || fail "Live (HLS) spielt nicht: $(status "d['player']")"
@@ -120,7 +121,10 @@ note "Film: $(status "(d['player'].get('title'), round(d['player'].get('position
 [ "$(status "d['player'].get('audioTracks',0)>=2")" = "True" ] || fail "Tonspuren des Films wurden nicht erkannt"
 [ "$(status "d['player'].get('subtitleTracks',0)>=1")" = "True" ] || fail "Untertitel des Films wurden nicht erkannt"
 shot film_laeuft
-sleep 3
+launch -demoServer "$SERVER" -screen movieplayer -liveFormat ts -keepControls YES
+wait_status "d['player'].get('ready',0)>=1 and d['player'].get('position',0)>20" 120 || fail "Film mit Bedienung spielt nicht: $(status "d['player']")"
+shot film_bedienung
+sleep 2
 
 # App mitten im Film beenden – die Stelle muss trotzdem gemerkt sein
 launch -demoServer "$SERVER" -screen detail

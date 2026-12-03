@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Sucht einen verfügbaren iPhone-Simulator aus (neueste iOS-Version) und gibt seine Kennung aus."""
 import json
+import re
 import subprocess
 import sys
 
@@ -14,7 +15,7 @@ for runtime, devices in data["devices"].items():
         name = d["name"]
         if not name.startswith("iPhone") or not d.get("isAvailable", True):
             continue
-        plain = not any(w in name for w in ("Pro", "Plus", "SE", "mini", "e"))  # normales Modell bevorzugen
+        plain = re.fullmatch(r"iPhone \d+", name) is not None  # normales Modell bevorzugen
         score = (version, plain, name)
         if best is None or score > best[0]:
             best = (score, d["udid"], name, runtime)

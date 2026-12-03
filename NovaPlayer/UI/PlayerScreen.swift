@@ -12,6 +12,8 @@ struct PlayerScreen: View {
     @State private var hideTask: Task<Void, Never>?
     @State private var scrubbing = false
     @State private var scrubValue = 0.0
+    /// Nur für den automatischen Test: Bedienung bleibt eingeblendet.
+    private let keepControls = UserDefaults.standard.bool(forKey: "keepControls")
 
     var body: some View {
         ZStack {
@@ -42,6 +44,9 @@ struct PlayerScreen: View {
             scheduleHide()
         }
         .onDisappear { vm.stop() }
+        .onReceive(NotificationCenter.default.publisher(for: UIApplication.willResignActiveNotification)) { _ in
+            vm.persist()
+        }
     }
 
     private var controls: some View {
@@ -193,6 +198,7 @@ struct PlayerScreen: View {
 
     private func scheduleHide() {
         hideTask?.cancel()
+        if keepControls { return }
         hideTask = Task { @MainActor in
             try? await Task.sleep(nanoseconds: 4_500_000_000)
             if Task.isCancelled || scrubbing { return }
@@ -246,6 +252,7 @@ final class PlayerViewModel: NSObject, ObservableObject, VLCMediaPlayerDelegate 
     private var retries = 0
     private var readyCount = 0
     private var lastStatusWrite = 0.0
+    private var lastProgressSave = 0.0
     private var epgTask: Task<Void, Never>?
     private var retryTask: Task<Void, Never>?
     private var stopped = false
@@ -402,6 +409,11 @@ final class PlayerViewModel: NSObject, ObservableObject, VLCMediaPlayerDelegate 
             if audioTracks.isEmpty { refreshTracks() }
             report()
         }
+        // Stelle regelmäßig merken – auch wenn die App später hart beendet wird
+        if now - lastProgressSave > 5 {
+            lastProgressSave = now
+            saveProgress()
+        }
     }
 
     private func refreshTracks() {
@@ -460,6 +472,9 @@ final class PlayerViewModel: NSObject, ObservableObject, VLCMediaPlayerDelegate 
     }
 
     // MARK: - Fortschritt, Programm, Teststatus
+
+    /// Merkt die aktuelle Stelle (z. B. wenn die App in den Hintergrund geht).
+    func persist() { saveProgress() }
 
     private func saveProgress() {
         guard let item = current, !item.live, everPlayed, duration > 0 else { return }

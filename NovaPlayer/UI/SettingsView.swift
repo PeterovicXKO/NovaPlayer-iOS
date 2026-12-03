@@ -62,6 +62,8 @@ struct SettingsView: View {
                     Text("Nova Player ist ein reiner Player und enthält keine Inhalte.")
                 }
             }
+            .scrollContentBackground(.hidden)
+            .background(AppBackground())
             .navigationTitle("Einstellungen")
             .navigationBarTitleDisplayMode(.inline)
             .sheet(isPresented: $adding) {
