@@ -1,0 +1,9 @@
+*.xcodeproj
+*.xcworkspace
+Pods/
+build/
+DerivedData/
+NovaPlayer/Info.plist
+ci-out/
+update.tar.gz
+*.ipa
