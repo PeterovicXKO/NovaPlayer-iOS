@@ -1,0 +1,5 @@
+1246:	 Executed 4 tests, with 0 failures (0 unexpected) in 2.249 (2.251) seconds
+1257:	 Executed 4 tests, with 0 failures (0 unexpected) in 0.098 (0.099) seconds
+1259:	 Executed 8 tests, with 0 failures (0 unexpected) in 2.348 (2.352) seconds
+1261:	 Executed 8 tests, with 0 failures (0 unexpected) in 2.348 (2.353) seconds
+1269:** TEST SUCCEEDED **

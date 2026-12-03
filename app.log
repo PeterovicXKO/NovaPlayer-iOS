@@ -1,0 +1,400 @@
+2026-12-03 19:34:02.933 Df NovaPlayer[27207:13c87] [com.apple.runningboard:connection] Identity resolved as app<com.nova.player.ios((null))>
+2026-12-03 19:34:02.933 Df NovaPlayer[27207:13c78] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-03 19:34:02.934 Df NovaPlayer[27207:13c78] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-03 19:34:02.935 Df NovaPlayer[27207:13c82] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002102e40>
+2026-12-03 19:34:02.936 Df NovaPlayer[27207:13c82] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000170b000>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1094 (elapsed = 0).
+2026-12-03 19:34:02.936 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-03 19:34:02.936 A  NovaPlayer[27207:13c83] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-03 19:34:02.937 Df NovaPlayer[27207:13c78] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x60000020ec20; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-03 19:34:02.937 Df NovaPlayer[27207:13c78] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003000480 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-03 19:34:02.938 Df NovaPlayer[27207:13c78] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003000480 com.apple.frontboard.systemappservices> sent handshake
+2026-12-03 19:34:02.939 Df NovaPlayer[27207:13c78] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x6000002113c0>
+2026-12-03 19:34:02.941 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-03 19:34:02.942 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-03 19:34:02.942 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-03 19:34:02.943 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-03 19:34:02.944 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-03 19:34:02.945 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-03 19:34:02.945 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-03 19:34:02.946 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-03 19:34:02.946 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-03 19:34:02.947 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-03 19:34:02.947 Df NovaPlayer[27207:13c78] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x104f0a500> for initial
+2026-12-03 19:34:02.947 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-03 19:34:02.947 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-03 19:34:02.948 Df NovaPlayer[27207:13c78] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x104f0a500> for CADisplay KVO
+2026-12-03 19:34:02.948 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-03 19:34:02.948 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-03 19:34:02.948 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-03 19:34:02.950 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-03 19:34:02.951 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-03 19:34:02.951 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-03 19:34:02.951 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-03 19:34:02.952 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-03 19:34:02.952 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-03 19:34:02.953 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-03 19:34:02.953 Df NovaPlayer[27207:13c82] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-03 19:34:02.954 Df NovaPlayer[27207:13c88] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-03 19:34:02.954 Df NovaPlayer[27207:13c88] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-03 19:34:02.956 Df NovaPlayer[27207:13c78] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-03 19:34:02.957 Df NovaPlayer[27207:13c78] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-03 19:34:02.959 Df NovaPlayer[27207:13c88] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-03 19:34:02.960 Df NovaPlayer[27207:13c88] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-03 19:34:02.962 Df NovaPlayer[27207:13c88] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-03 19:34:02.967 Df NovaPlayer[27207:13c78] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-03 19:34:02.968 Df NovaPlayer[27207:13c78] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-03 19:34:02.969 Df NovaPlayer[27207:13c78] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-03 19:34:02.970 Df NovaPlayer[27207:13c78] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-03 19:34:02.971 Df NovaPlayer[27207:13c78] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
+2026-12-03 19:34:02.975 Df NovaPlayer[27207:13c78] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
+2026-12-03 19:34:02.983 Df NovaPlayer[27207:13c78] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-03 19:34:02.983 Df NovaPlayer[27207:13c78] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-03 19:34:02.984 Df NovaPlayer[27207:13c78] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-03 19:34:02.991 Df NovaPlayer[27207:13c78] [com.apple.xpc:connection] [0x1053144f0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-03 19:34:03.051 Df NovaPlayer[27207:13c78] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-03 19:34:03.051 Df NovaPlayer[27207:13c78] [com.apple.xpc:connection] [0x104f0c540] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-03 19:34:03.054 Df NovaPlayer[27207:13c87] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-03 19:34:03.068 Df NovaPlayer[27207:13c78] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-03 19:34:03.068 Df NovaPlayer[27207:13c78] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x600002102e40>
+2026-12-03 19:34:03.068 Df NovaPlayer[27207:13c78] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002102e40>
+2026-12-03 19:34:03.068 Df NovaPlayer[27207:13c78] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001702780>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1094 (elapsed = 0).
+2026-12-03 19:34:03.069 Df NovaPlayer[27207:13c78] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 2048 -> 2080; animating application lifecycle event: 1
+2026-12-03 19:34:03.070 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.071 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.071 Df NovaPlayer[27207:13c78] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x6000029164c0>; with scene: <UIWindowScene: 0x10540fa70>
+2026-12-03 19:34:03.072 Df NovaPlayer[27207:13c78] [com.apple.BacklightServices:scenes] 0x600000c1cc30 setDelegate:<0x600000c1ccc0 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.nova.player.ios-default
+2026-12-03 19:34:03.072 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.073 Df NovaPlayer[27207:13c78] [com.apple.UIKit:EventDeferring] [0x600002903aa0] Initialized with scene: <UIWindowScene: 0x10540fa70>; behavior: <_UIEventDeferringBehavior_iOS: 0x60000021bd80>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-03 19:34:03.075 Df NovaPlayer[27207:13c89] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-03 19:34:03.075 Df NovaPlayer[27207:13c78] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x60000260cd80; process scope; status: target> was:none
+2026-12-03 19:34:03.076 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-03 19:34:03.076 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x10540fa70; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.nova.player.ios-default
+2026-12-03 19:34:03.076 Df NovaPlayer[27207:13c78] [com.apple.UIKit:EventDeferring] [0x600002903aa0] Scene target of event deferring environments did update: scene: 0x10540fa70; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-03 19:34:03.076 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10540fa70; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.nova.player.ios-default
+2026-12-03 19:34:03.076 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c20540: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-03 19:34:03.076 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-03 19:34:03.077 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10540fa70; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x10540fa70: Window scene became target of keyboard environment
+2026-12-03 19:34:03.078 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.078 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.114 Df NovaPlayer[27207:13c78] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIApplicationSceneDisplaySettings> on FBSSceneSettings
+2026-12-03 19:34:03.127 Df NovaPlayer[27207:13c78] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB) Scene updated orientation preferences: none -> ( Pu Ll Lr )
+2026-12-03 19:34:03.127 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-03 19:34:03.128 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x10540fa70: Window became key in scene: UIWindow: 0x104f0cde0; contextId: 0xC12F2FD8: reason: UIWindowScene: 0x10540fa70: Window requested to become key in scene: 0x104f0cde0
+2026-12-03 19:34:03.128 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10540fa70; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x104f0cde0; reason: UIWindowScene: 0x10540fa70: Window requested to become key in scene: 0x104f0cde0
+2026-12-03 19:34:03.128 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Window did become application key: UIWindow: 0x104f0cde0; contextId: 0xC12F2FD8; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.nova.player.ios-default
+2026-12-03 19:34:03.128 Df NovaPlayer[27207:13c78] [com.apple.UIKit:EventDeferring] [0x600002903aa0] Begin local event deferring requested for token: 0x60000260f240; environments: 1; reason: UIWindowScene: 0x10540fa70: Begin event deferring in keyboardFocus for window: 0x104f0cde0
+2026-12-03 19:34:03.131 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.132 Df NovaPlayer[27207:13c78] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.nova.player.ios-default  persistentID: EB129B80-A371-4FC9-BAD8-5929E45835FB
+2026-12-03 19:34:03.132 Df NovaPlayer[27207:13c78] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 2080
+2026-12-03 19:34:03.133 Df NovaPlayer[27207:13c78] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-03 19:34:03.133 Df NovaPlayer[27207:13c88] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x60000260cd80; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.nova.player.ios-default; status: ancestor> was:target
+2026-12-03 19:34:03.133 Df NovaPlayer[27207:13c78] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-03 19:34:03.133 Df NovaPlayer[27207:13c78] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-03 19:34:03.134 Df NovaPlayer[27207:13c88] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-03 19:34:03.134 Df NovaPlayer[27207:13c88] [com.apple.xpc:session] [0x600002117070] Session created.
+2026-12-03 19:34:03.134 Df NovaPlayer[27207:13c88] [com.apple.xpc:session] [0x600002117070] Session created from connection [0x105411d90]
+2026-12-03 19:34:03.134 Df NovaPlayer[27207:13c88] [com.apple.xpc:connection] [0x105411d90] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-03 19:34:03.135 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.135 Df NovaPlayer[27207:13c88] [com.apple.xpc:session] [0x600002117070] Session activated
+2026-12-03 19:34:03.141 A  NovaPlayer[27207:13c78] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-03 19:34:03.195 Df NovaPlayer[27207:13c78] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-12-03 19:34:03.200 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.204 Df NovaPlayer[27207:13c88] [com.apple.xpc:connection] [0x1053157b0] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+2026-12-03 19:34:03.279 Df NovaPlayer[27207:13c78] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-12-03 19:34:03.279 Df NovaPlayer[27207:13c78] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-12-03 19:34:03.279 Df NovaPlayer[27207:13c78] [com.apple.UIKit:_UIVisualStyleRegistry] Note: no default visual style class registered as fallback for stylable class UIActivityIndicatorView
+2026-12-03 19:34:03.279 Df NovaPlayer[27207:13c78] [PrototypeTools:domain] Not observing PTDefaults on customer install.
+2026-12-03 19:34:03.301 Df NovaPlayer[27207:13c78] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-12-03 19:34:03.302 Df NovaPlayer[27207:13c78] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-12-03 19:34:03.317 Df NovaPlayer[27207:13c89] [com.apple.calls.callkit:Default] Call host has no calls
+2026-12-03 19:34:03.349 Df NovaPlayer[27207:13c78] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-12-03 19:34:03.349 Df NovaPlayer[27207:13c78] [com.apple.UIKit:_UIVisualStyleRegistry] Warning: no visual style classes have been registered at all.
+2026-12-03 19:34:03.381 Df NovaPlayer[27207:13c78] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [65D5BA7C-5695-4757-A3F6-F88E172278E5] (reporting strategy default)>
+2026-12-03 19:34:03.382 Df NovaPlayer[27207:13c78] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [54C241F5-24FD-4762-87CA-A9530AA2A818] (reporting strategy default)>
+2026-12-03 19:34:03.382 Df NovaPlayer[27207:13c78] [com.apple.network:activity] Set activity <nw_activity 50:1 [65D5BA7C-5695-4757-A3F6-F88E172278E5] (reporting strategy default)> as the global parent
+2026-12-03 19:34:03.382 Df NovaPlayer[27207:13c78] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-03 19:34:03.382 Df NovaPlayer[27207:13c78] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x60000170b000>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1094 (elapsed = 0), _expireHandler: (null)
+2026-12-03 19:34:03.382 Df NovaPlayer[27207:13c78] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002102e40> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x60000170b000>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 1094 (elapsed = 0))
+2026-12-03 19:34:03.383 Df NovaPlayer[27207:13c78] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-03 19:34:03.383 Df NovaPlayer[27207:13c78] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.nova.player.ios-default  persistentID: EB129B80-A371-4FC9-BAD8-5929E45835FB
+2026-12-03 19:34:03.384 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.384 A  NovaPlayer[27207:13c89] (RunningBoardServices) didChangeInheritances
+2026-12-03 19:34:03.394 A  NovaPlayer[27207:13c89] (RunningBoardServices) didChangeInheritances
+2026-12-03 19:34:03.395 Df NovaPlayer[27207:13c78] [com.apple.UIKit:EventDeferring] [0x600002903aa0] Scene target of event deferring environments did update: scene: 0x10540fa70; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-03 19:34:03.395 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10540fa70; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.nova.player.ios-default
+2026-12-03 19:34:03.399 Df NovaPlayer[27207:13c78] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10540fa70> (EB129B80-A371-4FC9-BAD8-5929E45835FB)
+2026-12-03 19:34:03.399 Df NovaPlayer[27207:13c78] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.nova.player.ios-default  persistentID: EB129B80-A371-4FC9-BAD8-5929E45835FB
+2026-12-03 19:34:03.400 Df NovaPlayer[27207:13c78] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-03 19:34:03.400 Df NovaPlayer[27207:13c78] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-03 19:34:03.401 Df NovaPlayer[27207:13c78] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-03 19:34:03.403 Df NovaPlayer[27207:13c78] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-03 19:34:03.403 Df NovaPlayer[27207:13c78] [com.apple.xpc:connection] [0x105328370] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-03 19:34:03.406 Df NovaPlayer[27207:13c78] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-03 19:34:03.407 Df NovaPlayer[27207:13c78] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-03 19:34:03.464 Df NovaPlayer[27207:13c78] [com.apple.network:activity] <nw_activity 50:1 [65D5BA7C-5695-4757-A3F6-F88E172278E5] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1067ms
+2026-12-03 19:34:03.464 Df NovaPlayer[27207:13c78] [com.apple.network:activity] <nw_activity 50:2 [54C241F5-24FD-4762-87CA-A9530AA2A818] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1067ms
+2026-12-03 19:34:03.464 Df NovaPlayer[27207:13c78] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [65D5BA7C-5695-4757-A3F6-F88E172278E5] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-03 19:34:03.464 Df NovaPlayer[27207:13c78] [com.apple.network:activity] Unset the global parent activity
+2026-12-03 19:34:03.485 Df NovaPlayer[27207:13c78] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-03 19:34:03.487 A  NovaPlayer[27207:13c89] (RunningBoardServices) didChangeInheritances
+2026-12-03 19:34:03.588 Df NovaPlayer[27207:13c8b] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-03 19:34:03.589 Df NovaPlayer[27207:13c8b] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x600001702780>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1094 (elapsed = 0), _expireHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-03 19:34:03.589 Df NovaPlayer[27207:13c8b] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002102e40> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x600001702780>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 1094 (elapsed = 0))
+2026-12-03 19:34:03.589 Df NovaPlayer[27207:13c8b] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002102e40> for task identifier: 2
+2026-12-03 19:34:03.852 Df NovaPlayer[27207:13c83] [com.apple.network:] networkd_settings_read_from_file initialized networkd settings by reading plist directly
+2026-12-03 19:34:03.853 Df NovaPlayer[27207:13c83] [com.apple.network:] networkd_settings_read_from_file initialized networkd settings by reading plist directly
+2026-12-03 19:34:03.866 Df NovaPlayer[27207:13c83] [com.apple.CFNetwork:Default] Task <2CA1B2AD-152F-4FA7-BC92-1D0C0630ED44>.<1> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-03 19:34:03.866 Df NovaPlayer[27207:13c89] [com.apple.CFNetwork:Default] Task <E5753A33-4D39-499D-97E5-7234CAEF4CD7>.<3> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-03 19:34:03.866 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <A0C3DACE-7EE8-4B49-A7DC-85FFC78F9114>.<2> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-03 19:34:03.866 A  NovaPlayer[27207:13c83] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-03 19:34:03.867 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <FE7AA9AE-341B-4D96-A6DE-5F342F3CDF8E>.<4> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-03 19:34:03.868 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <14D4D892-947C-4CEC-A5E0-023190B21C58>.<5> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-03 19:34:03.868 Df NovaPlayer[27207:13c83] [com.apple.CFNetwork:Default] Task <D439EF51-CDF8-40D7-8E7C-62A20DABC25C>.<7> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-03 19:34:03.868 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <D4654490-CAEC-4D03-9CE4-D4F7A6F232F3>.<8> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-03 19:34:03.868 Df NovaPlayer[27207:13c89] [com.apple.CFNetwork:Default] Task <93B96726-F6B9-4944-963E-4C118D0F7657>.<6> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-03 19:34:03.868 Df NovaPlayer[27207:13c83] [com.apple.CFNetwork:Default] Task <F745D387-D2BD-4D24-A9ED-99D64365747B>.<9> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-03 19:34:03.880 A  NovaPlayer[27207:13c82] (libsystem_containermanager.dylib) container_system_group_path_for_identifier
+2026-12-03 19:34:03.880 Df NovaPlayer[27207:13c82] [com.apple.containermanager:xpc] Requesting container lookup; class = 13, identifier = com.apple.nsurlsessiond, group_identifier = systemgroup.com.apple.nsurlstoragedresources, create = 1, temp = 0, euid = 501, uid = 501
+2026-12-03 19:34:03.880 A  NovaPlayer[27207:13c82] (libsystem_containermanager.dylib) container_query_t
+2026-12-03 19:34:03.880 A  NovaPlayer[27207:13c8b] (Security) SecTrustReportNetworkingAnalytics
+2026-12-03 19:34:03.880 Df NovaPlayer[27207:13c82] [com.apple.containermanager:xpc] Query; euid = 501, uid = 501, class = 13, identifier = [com.apple.nsurlsessiond](1), flags = 900000003
+2026-12-03 19:34:03.881 Df NovaPlayer[27207:13c8b] [com.apple.securityd:keychain] System Keychain Always Supported set via feature flag to disabled
+2026-12-03 19:34:03.881 Df NovaPlayer[27207:13c8b] [com.apple.xpc:connection] [0x104f5c5d0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-03 19:34:03.883 Df NovaPlayer[27207:13c8b] [com.apple.securityd:SecError] SecTrustReportNetworkingAnalytics failed with error: -4
+2026-12-03 19:34:03.885 Df NovaPlayer[27207:13c82] [com.apple.containermanager:unspecified] _container_query_get_result_at_index: success
+2026-12-03 19:34:03.885 A  NovaPlayer[27207:13c82] (libsystem_containermanager.dylib) container_copy_object
+2026-12-03 19:34:03.885 Df NovaPlayer[27207:13c82] [com.apple.containermanager:unspecified] container_system_group_path_for_identifier: success
+2026-12-03 19:34:03.888 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Initializing NSHTTPCookieStorage singleton
+2026-12-03 19:34:03.888 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Initializing CFHTTPCookieStorage singleton
+2026-12-03 19:34:03.888 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Creating default cookie storage with process/bundle identifier
+2026-12-03 19:34:03.889 A  NovaPlayer[27207:13c8b] (Security) SecTrustReportNetworkingAnalytics
+2026-12-03 19:34:03.889 Df NovaPlayer[27207:13c8b] [com.apple.securityd:SecError] SecTrustReportNetworkingAnalytics failed with error: -4
+2026-12-03 19:34:03.889 A  NovaPlayer[27207:13c8b] (Security) SecTrustReportNetworkingAnalytics
+2026-12-03 19:34:03.889 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Initializing AlternativeServices Storage singleton
+2026-12-03 19:34:03.890 Df NovaPlayer[27207:13c82] [com.apple.FileURL:default] kExcludedFromBackupXattrName set on path: /Users/runner/Library/Developer/CoreSimulator/Devices/AF1084DD-B9A3-4B27-9DA0-D24495E71629/data/Containers/Data/Application/58901354-FA0A-46D4-B08B-09BD0AE7B8F8/Library/HTTPStorages/com.nova.player.ios
+2026-12-03 19:34:03.890 Df NovaPlayer[27207:13c8b] [com.apple.securityd:SecError] SecTrustReportNetworkingAnalytics failed with error: -4
+2026-12-03 19:34:03.891 A  NovaPlayer[27207:13c8b] (Security) SecTrustReportNetworkingAnalytics
+2026-12-03 19:34:03.892 Df NovaPlayer[27207:13c8b] [com.apple.securityd:SecError] SecTrustReportNetworkingAnalytics failed with error: -4
+2026-12-03 19:34:03.892 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Default] Garbage collection for alternative services
+2026-12-03 19:34:03.893 A  NovaPlayer[27207:13c8b] (Security) SecTrustReportNetworkingAnalytics
+2026-12-03 19:34:03.895 Df NovaPlayer[27207:13c8b] [com.apple.securityd:SecError] SecTrustReportNetworkingAnalytics failed with error: -4
+2026-12-03 19:34:03.895 A  NovaPlayer[27207:13c8b] (Security) SecTrustReportNetworkingAnalytics
+2026-12-03 19:34:03.896 Df NovaPlayer[27207:13c8b] [com.apple.securityd:SecError] SecTrustReportNetworkingAnalytics failed with error: -4
+2026-12-03 19:34:03.896 A  NovaPlayer[27207:13c8b] (Security) SecTrustReportNetworkingAnalytics
+2026-12-03 19:34:03.896 Df NovaPlayer[27207:13c8b] [com.apple.securityd:SecError] SecTrustReportNetworkingAnalytics failed with error: -4
+2026-12-03 19:34:03.897 A  NovaPlayer[27207:13c8b] (Security) SecTrustReportNetworkingAnalytics
+2026-12-03 19:34:03.899 Df NovaPlayer[27207:13c8b] [com.apple.securityd:SecError] SecTrustReportNetworkingAnalytics failed with error: -4
+2026-12-03 19:34:03.899 A  NovaPlayer[27207:13c8b] (Security) SecTrustReportNetworkingAnalytics
+2026-12-03 19:34:03.900 Df NovaPlayer[27207:13c8b] [com.apple.securityd:SecError] SecTrustReportNetworkingAnalytics failed with error: -4
+2026-12-03 19:34:03.904 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <93B96726-F6B9-4944-963E-4C118D0F7657>.<6> not allowed to create a new connection (existing Connection 1)
+2026-12-03 19:34:03.905 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <F745D387-D2BD-4D24-A9ED-99D64365747B>.<9> not allowed to create a new connection (existing Connection 1)
+2026-12-03 19:34:03.905 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <D4654490-CAEC-4D03-9CE4-D4F7A6F232F3>.<8> not allowed to create a new connection (existing Connection 1)
+2026-12-03 19:34:03.905 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 1: starting, TC(0x0)
+2026-12-03 19:34:03.905 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C1 AFA6495A-93CC-492B-89BE-AFC43469A191 IPv4#8bc1c869:8899 tcp, url: http://127.0.0.1:8899/img/poster/9.png, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{3E3369E1-461B-4327-BA63-D35CC56C695B}{(null)}{Y}{2}{0x0} (private), proc: 444CBB51-D979-3A00-A5E1-150857597EBA, delegated upid: 0] start
+2026-12-03 19:34:03.907 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C1 IPv4#8bc1c869:8899 initial parent-flow ((null))] event: path:start @0.001s
+2026-12-03 19:34:03.908 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C1 IPv4#8bc1c869:8899 waiting parent-flow (satisfied (Path is satisfied), interface: lo0)] event: path:satisfied @0.002s, uuid: 592CB817-6EC9-422D-B3A8-7C9ECD607C6C
+2026-12-03 19:34:03.914 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C1 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:start_connect @0.009s
+2026-12-03 19:34:03.914 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C1] reporting state preparing
+2026-12-03 19:34:03.915 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <A0C3DACE-7EE8-4B49-A7DC-85FFC78F9114>.<2> setting up Connection 1
+2026-12-03 19:34:03.915 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 2: starting, TC(0x0)
+2026-12-03 19:34:03.915 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C2 EDD26AFE-DED6-4158-81BB-FD4C39FB48DD IPv4#8bc1c869:8899 tcp, url: http://127.0.0.1:8899/img/poster/7.png, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{3E3369E1-461B-4327-BA63-D35CC56C695B}{(null)}{Y}{2}{0x0} (private), proc: 444CBB51-D979-3A00-A5E1-150857597EBA, delegated upid: 0] start
+2026-12-03 19:34:03.915 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C2 IPv4#8bc1c869:8899 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-03 19:34:03.915 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C2 IPv4#8bc1c869:8899 waiting parent-flow (satisfied (Path is satisfied), interface: lo0)] event: path:satisfied @0.000s, uuid: 592CB817-6EC9-422D-B3A8-7C9ECD607C6C
+2026-12-03 19:34:03.917 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C2 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:start_connect @0.002s
+2026-12-03 19:34:03.917 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C2] reporting state preparing
+2026-12-03 19:34:03.917 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <FE7AA9AE-341B-4D96-A6DE-5F342F3CDF8E>.<4> setting up Connection 2
+2026-12-03 19:34:03.918 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 3: starting, TC(0x0)
+2026-12-03 19:34:03.918 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C3 0AD300DD-84C0-49D9-8C38-7869C4DD20A9 IPv4#8bc1c869:8899 tcp, url: http://127.0.0.1:8899/img/poster/2.png, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{3E3369E1-461B-4327-BA63-D35CC56C695B}{(null)}{Y}{2}{0x0} (private), proc: 444CBB51-D979-3A00-A5E1-150857597EBA, delegated upid: 0] start
+2026-12-03 19:34:03.918 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C3 IPv4#8bc1c869:8899 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-03 19:34:03.919 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C3 IPv4#8bc1c869:8899 waiting parent-flow (satisfied (Path is satisfied), interface: lo0)] event: path:satisfied @0.001s, uuid: 592CB817-6EC9-422D-B3A8-7C9ECD607C6C
+2026-12-03 19:34:03.920 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C3 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:start_connect @0.002s
+2026-12-03 19:34:03.920 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C3] reporting state preparing
+2026-12-03 19:34:03.920 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <E5753A33-4D39-499D-97E5-7234CAEF4CD7>.<3> setting up Connection 3
+2026-12-03 19:34:03.920 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 4: starting, TC(0x0)
+2026-12-03 19:34:03.921 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C4 9D13817E-399B-491C-A421-7C12447D1346 IPv4#8bc1c869:8899 tcp, url: http://127.0.0.1:8899/img/poster/6.png, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{3E3369E1-461B-4327-BA63-D35CC56C695B}{(null)}{Y}{2}{0x0} (private), proc: 444CBB51-D979-3A00-A5E1-150857597EBA, delegated upid: 0] start
+2026-12-03 19:34:03.921 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C4 IPv4#8bc1c869:8899 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-03 19:34:03.921 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C4 IPv4#8bc1c869:8899 waiting parent-flow (satisfied (Path is satisfied), interface: lo0)] event: path:satisfied @0.000s, uuid: 592CB817-6EC9-422D-B3A8-7C9ECD607C6C
+2026-12-03 19:34:03.922 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C4 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:start_connect @0.001s
+2026-12-03 19:34:03.922 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C4] reporting state preparing
+2026-12-03 19:34:03.923 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <2CA1B2AD-152F-4FA7-BC92-1D0C0630ED44>.<1> setting up Connection 4
+2026-12-03 19:34:03.923 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 5: starting, TC(0x0)
+2026-12-03 19:34:03.923 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C5 DD6B5329-87A6-46B4-ADB2-9889E316AB7D IPv4#8bc1c869:8899 tcp, url: http://127.0.0.1:8899/img/poster/8.png, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{3E3369E1-461B-4327-BA63-D35CC56C695B}{(null)}{Y}{2}{0x0} (private), proc: 444CBB51-D979-3A00-A5E1-150857597EBA, delegated upid: 0] start
+2026-12-03 19:34:03.923 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C5 IPv4#8bc1c869:8899 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-03 19:34:03.923 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C5 IPv4#8bc1c869:8899 waiting parent-flow (satisfied (Path is satisfied), interface: lo0)] event: path:satisfied @0.000s, uuid: 592CB817-6EC9-422D-B3A8-7C9ECD607C6C
+2026-12-03 19:34:03.925 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C5 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:start_connect @0.001s
+2026-12-03 19:34:03.925 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C5] reporting state preparing
+2026-12-03 19:34:03.925 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <14D4D892-947C-4CEC-A5E0-023190B21C58>.<5> setting up Connection 5
+2026-12-03 19:34:03.925 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 6: starting, TC(0x0)
+2026-12-03 19:34:03.925 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C6 78B2CBBC-0B36-4BEA-AFCC-BF3BA6CEE641 IPv4#8bc1c869:8899 tcp, url: http://127.0.0.1:8899/img/poster/1.png, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{3E3369E1-461B-4327-BA63-D35CC56C695B}{(null)}{Y}{2}{0x0} (private), proc: 444CBB51-D979-3A00-A5E1-150857597EBA, delegated upid: 0] start
+2026-12-03 19:34:03.925 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C6 IPv4#8bc1c869:8899 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-03 19:34:03.926 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C6 IPv4#8bc1c869:8899 waiting parent-flow (satisfied (Path is satisfied), interface: lo0)] event: path:satisfied @0.000s, uuid: 592CB817-6EC9-422D-B3A8-7C9ECD607C6C
+2026-12-03 19:34:03.927 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C6 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:start_connect @0.001s
+2026-12-03 19:34:03.927 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C6] reporting state preparing
+2026-12-03 19:34:03.927 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <D439EF51-CDF8-40D7-8E7C-62A20DABC25C>.<7> setting up Connection 6
+2026-12-03 19:34:03.927 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_socket_handle_socket_event [C1:2] Socket received CONNECTED event
+2026-12-03 19:34:03.927 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C1 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Transport protocol connected (socket)
+2026-12-03 19:34:03.927 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C1 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_transport @0.022s
+2026-12-03 19:34:03.927 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C1 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Output protocol connected (CFNetworkConnection-3147154383)
+2026-12-03 19:34:03.927 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C1 IPv4#8bc1c869:8899 ready socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_connect @0.022s
+2026-12-03 19:34:03.928 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C1] reporting state ready
+2026-12-03 19:34:03.928 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_socket_handle_socket_event [C2:2] Socket received CONNECTED event
+2026-12-03 19:34:03.928 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C2 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Transport protocol connected (socket)
+2026-12-03 19:34:03.928 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C2 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_transport @0.013s
+2026-12-03 19:34:03.928 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C2 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Output protocol connected (CFNetworkConnection-3147154383)
+2026-12-03 19:34:03.928 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C2 IPv4#8bc1c869:8899 ready socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_connect @0.013s
+2026-12-03 19:34:03.928 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C2] reporting state ready
+2026-12-03 19:34:03.928 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 2: connected successfully
+2026-12-03 19:34:03.929 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 2: ready C(N) E(N)
+2026-12-03 19:34:03.929 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <FE7AA9AE-341B-4D96-A6DE-5F342F3CDF8E>.<4> now using Connection 2
+2026-12-03 19:34:03.934 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <FE7AA9AE-341B-4D96-A6DE-5F342F3CDF8E>.<4> sent request, body N 0
+2026-12-03 19:34:03.934 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_socket_handle_socket_event [C3:2] Socket received CONNECTED event
+2026-12-03 19:34:03.934 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C3 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Transport protocol connected (socket)
+2026-12-03 19:34:03.934 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C3 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_transport @0.016s
+2026-12-03 19:34:03.934 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C3 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Output protocol connected (CFNetworkConnection-3147154383)
+2026-12-03 19:34:03.934 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C3 IPv4#8bc1c869:8899 ready socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_connect @0.016s
+2026-12-03 19:34:03.934 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C3] reporting state ready
+2026-12-03 19:34:03.935 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_socket_handle_socket_event [C4:2] Socket received CONNECTED event
+2026-12-03 19:34:03.935 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C4 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Transport protocol connected (socket)
+2026-12-03 19:34:03.935 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C4 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_transport @0.014s
+2026-12-03 19:34:03.935 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C4 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Output protocol connected (CFNetworkConnection-3147154383)
+2026-12-03 19:34:03.935 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C4 IPv4#8bc1c869:8899 ready socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_connect @0.014s
+2026-12-03 19:34:03.935 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C4] reporting state ready
+2026-12-03 19:34:03.936 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_socket_handle_socket_event [C5:2] Socket received CONNECTED event
+2026-12-03 19:34:03.936 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C5 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Transport protocol connected (socket)
+2026-12-03 19:34:03.936 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C5 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_transport @0.013s
+2026-12-03 19:34:03.936 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C5 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Output protocol connected (CFNetworkConnection-3147154383)
+2026-12-03 19:34:03.937 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C5 IPv4#8bc1c869:8899 ready socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_connect @0.013s
+2026-12-03 19:34:03.937 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C5] reporting state ready
+2026-12-03 19:34:03.937 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 5: connected successfully
+2026-12-03 19:34:03.937 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 5: ready C(N) E(N)
+2026-12-03 19:34:03.937 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <14D4D892-947C-4CEC-A5E0-023190B21C58>.<5> now using Connection 5
+2026-12-03 19:34:03.937 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <14D4D892-947C-4CEC-A5E0-023190B21C58>.<5> sent request, body N 0
+2026-12-03 19:34:03.938 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_socket_handle_socket_event [C6:2] Socket received CONNECTED event
+2026-12-03 19:34:03.938 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C6 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Transport protocol connected (socket)
+2026-12-03 19:34:03.938 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C6 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_transport @0.012s
+2026-12-03 19:34:03.938 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_flow_connected [C6 IPv4#8bc1c869:8899 in_progress socket-flow (satisfied (Path is satisfied), interface: lo0)] Output protocol connected (CFNetworkConnection-3147154383)
+2026-12-03 19:34:03.938 Df NovaPlayer[27207:13c82] [com.apple.network:connection] [C6 IPv4#8bc1c869:8899 ready socket-flow (satisfied (Path is satisfied), interface: lo0)] event: flow:finish_connect @0.013s
+2026-12-03 19:34:03.939 Df NovaPlayer[27207:13c82] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C6] reporting state ready
+2026-12-03 19:34:03.939 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 1: connected successfully
+2026-12-03 19:34:03.939 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 1: ready C(N) E(N)
+2026-12-03 19:34:03.939 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <A0C3DACE-7EE8-4B49-A7DC-85FFC78F9114>.<2> now using Connection 1
+2026-12-03 19:34:03.940 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <A0C3DACE-7EE8-4B49-A7DC-85FFC78F9114>.<2> sent request, body N 0
+2026-12-03 19:34:03.940 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 3: connected successfully
+2026-12-03 19:34:03.940 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 3: ready C(N) E(N)
+2026-12-03 19:34:03.940 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <E5753A33-4D39-499D-97E5-7234CAEF4CD7>.<3> now using Connection 3
+2026-12-03 19:34:03.940 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <E5753A33-4D39-499D-97E5-7234CAEF4CD7>.<3> sent request, body N 0
+2026-12-03 19:34:03.940 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 4: connected successfully
+2026-12-03 19:34:03.940 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 4: ready C(N) E(N)
+2026-12-03 19:34:03.940 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <2CA1B2AD-152F-4FA7-BC92-1D0C0630ED44>.<1> now using Connection 4
+2026-12-03 19:34:03.941 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <2CA1B2AD-152F-4FA7-BC92-1D0C0630ED44>.<1> sent request, body N 0
+2026-12-03 19:34:03.941 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 6: connected successfully
+2026-12-03 19:34:03.941 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Connection 6: ready C(N) E(N)
+2026-12-03 19:34:03.941 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <D439EF51-CDF8-40D7-8E7C-62A20DABC25C>.<7> now using Connection 6
+2026-12-03 19:34:03.941 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <D439EF51-CDF8-40D7-8E7C-62A20DABC25C>.<7> sent request, body N 0
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c83] [com.apple.CFNetwork:Default] Task <A0C3DACE-7EE8-4B49-A7DC-85FFC78F9114>.<2> received response, status 200 content K
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <FE7AA9AE-341B-4D96-A6DE-5F342F3CDF8E>.<4> received response, status 200 content K
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <FE7AA9AE-341B-4D96-A6DE-5F342F3CDF8E>.<4> response ended
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <FE7AA9AE-341B-4D96-A6DE-5F342F3CDF8E>.<4> done using Connection 2
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C2] event: client:connection_idle @0.033s
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C2:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.948 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C2:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <93B96726-F6B9-4944-963E-4C118D0F7657>.<6> now using Connection 2
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C2] event: client:connection_reused @0.033s
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C2:2] nw_protocol_notification_type_connection_idle is false
+2026-12-03 19:34:03.948 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C2:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.948 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <93B96726-F6B9-4944-963E-4C118D0F7657>.<6> sent request, body N 0
+2026-12-03 19:34:03.949 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Summary] Task <FE7AA9AE-341B-4D96-A6DE-5F342F3CDF8E>.<4> summary for task success {transaction_duration_ms=69, response_status=200, connection=2, protocol="http/1.1", domain_lookup_duration_ms=0, connect_duration_ms=11, secure_connection_duration_ms=0, private_relay=false, request_start_ms=54, request_duration_ms=0, response_start_ms=68, response_duration_ms=0, request_bytes=220, request_throughput_kbps=8504, response_bytes=1673, response_throughput_kbps=82071, cache_hit=false}
+2026-12-03 19:34:03.949 Df NovaPlayer[27207:13c82] [com.apple.CoreAnalytics:client] No XPC connection in Simulator
+2026-12-03 19:34:03.949 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <FE7AA9AE-341B-4D96-A6DE-5F342F3CDF8E>.<4> finished successfully
+2026-12-03 19:34:03.949 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <A0C3DACE-7EE8-4B49-A7DC-85FFC78F9114>.<2> response ended
+2026-12-03 19:34:03.949 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <A0C3DACE-7EE8-4B49-A7DC-85FFC78F9114>.<2> done using Connection 1
+2026-12-03 19:34:03.949 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C1] event: client:connection_idle @0.043s
+2026-12-03 19:34:03.949 Df NovaPlayer[27207:13c84] [com.apple.CFNetwork:Summary] Task <A0C3DACE-7EE8-4B49-A7DC-85FFC78F9114>.<2> summary for task success {transaction_duration_ms=79, response_status=200, connection=1, protocol="http/1.1", domain_lookup_duration_ms=0, connect_duration_ms=13, secure_connection_duration_ms=0, private_relay=false, request_start_ms=69, request_duration_ms=0, response_start_ms=77, response_duration_ms=1, request_bytes=220, request_throughput_kbps=12480, response_bytes=1676, response_throughput_kbps=8832, cache_hit=false}
+2026-12-03 19:34:03.955 Df NovaPlayer[27207:13c84] [com.apple.CFNetwork:Default] Task <A0C3DACE-7EE8-4B49-A7DC-85FFC78F9114>.<2> finished successfully
+2026-12-03 19:34:03.956 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C1:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.956 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.956 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <F745D387-D2BD-4D24-A9ED-99D64365747B>.<9> now using Connection 1
+2026-12-03 19:34:03.956 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C1] event: client:connection_reused @0.050s
+2026-12-03 19:34:03.956 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C1:2] nw_protocol_notification_type_connection_idle is false
+2026-12-03 19:34:03.956 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.956 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <F745D387-D2BD-4D24-A9ED-99D64365747B>.<9> sent request, body N 0
+2026-12-03 19:34:03.956 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <93B96726-F6B9-4944-963E-4C118D0F7657>.<6> received response, status 200 content K
+2026-12-03 19:34:03.956 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <93B96726-F6B9-4944-963E-4C118D0F7657>.<6> response ended
+2026-12-03 19:34:03.956 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <93B96726-F6B9-4944-963E-4C118D0F7657>.<6> done using Connection 2
+2026-12-03 19:34:03.956 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <E5753A33-4D39-499D-97E5-7234CAEF4CD7>.<3> received response, status 200 content K
+2026-12-03 19:34:03.957 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Summary] Task <93B96726-F6B9-4944-963E-4C118D0F7657>.<6> summary for task success {transaction_duration_ms=77, response_status=200, connection=2, reused=1, reused_after_ms=0, request_start_ms=68, request_duration_ms=0, response_start_ms=76, response_duration_ms=0, request_bytes=220, request_throughput_kbps=48887, response_bytes=1676, response_throughput_kbps=150568, cache_hit=false}
+2026-12-03 19:34:03.957 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Default] Task <93B96726-F6B9-4944-963E-4C118D0F7657>.<6> finished successfully
+2026-12-03 19:34:03.957 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <E5753A33-4D39-499D-97E5-7234CAEF4CD7>.<3> response ended
+2026-12-03 19:34:03.957 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <E5753A33-4D39-499D-97E5-7234CAEF4CD7>.<3> done using Connection 3
+2026-12-03 19:34:03.957 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C2] event: client:connection_idle @0.042s
+2026-12-03 19:34:03.958 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C2:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.959 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C2:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.959 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <D4654490-CAEC-4D03-9CE4-D4F7A6F232F3>.<8> now using Connection 2
+2026-12-03 19:34:03.959 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C2] event: client:connection_reused @0.044s
+2026-12-03 19:34:03.959 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C2:2] nw_protocol_notification_type_connection_idle is false
+2026-12-03 19:34:03.959 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C2:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.960 Df NovaPlayer[27207:13c84] [com.apple.CFNetwork:Summary] Task <E5753A33-4D39-499D-97E5-7234CAEF4CD7>.<3> summary for task success {transaction_duration_ms=80, response_status=200, connection=3, protocol="http/1.1", domain_lookup_duration_ms=0, connect_duration_ms=14, secure_connection_duration_ms=0, private_relay=false, request_start_ms=60, request_duration_ms=0, response_start_ms=77, response_duration_ms=0, request_bytes=220, request_throughput_kbps=70304, response_bytes=1788, response_throughput_kbps=16145, cache_hit=false}
+2026-12-03 19:34:03.960 Df NovaPlayer[27207:13c84] [com.apple.CFNetwork:Default] Task <E5753A33-4D39-499D-97E5-7234CAEF4CD7>.<3> finished successfully
+2026-12-03 19:34:03.960 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C3] event: client:connection_idle @0.042s
+2026-12-03 19:34:03.960 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C3:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.960 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C3:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.960 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C3] event: client:connection_idle @0.042s
+2026-12-03 19:34:03.961 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C3:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.961 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C3:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.961 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <2CA1B2AD-152F-4FA7-BC92-1D0C0630ED44>.<1> received response, status 200 content K
+2026-12-03 19:34:03.961 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <2CA1B2AD-152F-4FA7-BC92-1D0C0630ED44>.<1> response ended
+2026-12-03 19:34:03.961 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <2CA1B2AD-152F-4FA7-BC92-1D0C0630ED44>.<1> done using Connection 4
+2026-12-03 19:34:03.961 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <14D4D892-947C-4CEC-A5E0-023190B21C58>.<5> received response, status 200 content K
+2026-12-03 19:34:03.961 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <14D4D892-947C-4CEC-A5E0-023190B21C58>.<5> response ended
+2026-12-03 19:34:03.962 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <14D4D892-947C-4CEC-A5E0-023190B21C58>.<5> done using Connection 5
+2026-12-03 19:34:03.962 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C4] event: client:connection_idle @0.040s
+2026-12-03 19:34:03.962 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Summary] Task <2CA1B2AD-152F-4FA7-BC92-1D0C0630ED44>.<1> summary for task success {transaction_duration_ms=82, response_status=200, connection=4, protocol="http/1.1", domain_lookup_duration_ms=0, connect_duration_ms=13, secure_connection_duration_ms=0, private_relay=false, request_start_ms=61, request_duration_ms=0, response_start_ms=81, response_duration_ms=0, request_bytes=220, request_throughput_kbps=65039, response_bytes=1733, response_throughput_kbps=31221, cache_hit=false}
+2026-12-03 19:34:03.963 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C4:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.963 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C4:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.963 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C4] event: client:connection_idle @0.042s
+2026-12-03 19:34:03.963 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C4:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.963 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C4:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.963 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C5] event: client:connection_idle @0.040s
+2026-12-03 19:34:03.963 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <2CA1B2AD-152F-4FA7-BC92-1D0C0630ED44>.<1> finished successfully
+2026-12-03 19:34:03.963 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Summary] Task <14D4D892-947C-4CEC-A5E0-023190B21C58>.<5> summary for task success {transaction_duration_ms=84, response_status=200, connection=5, protocol="http/1.1", domain_lookup_duration_ms=0, connect_duration_ms=12, secure_connection_duration_ms=0, private_relay=false, request_start_ms=57, request_duration_ms=0, response_start_ms=81, response_duration_ms=0, request_bytes=220, request_throughput_kbps=23472, response_bytes=1684, response_throughput_kbps=36811, cache_hit=false}
+2026-12-03 19:34:03.965 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C5:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.966 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C5:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.966 Df NovaPlayer[27207:13c82] [com.apple.CFNetwork:Default] Task <14D4D892-947C-4CEC-A5E0-023190B21C58>.<5> finished successfully
+2026-12-03 19:34:03.966 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C5] event: client:connection_idle @0.042s
+2026-12-03 19:34:03.967 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C5:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.967 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C5:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.968 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <D439EF51-CDF8-40D7-8E7C-62A20DABC25C>.<7> received response, status 200 content K
+2026-12-03 19:34:03.968 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <D439EF51-CDF8-40D7-8E7C-62A20DABC25C>.<7> response ended
+2026-12-03 19:34:03.968 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <D439EF51-CDF8-40D7-8E7C-62A20DABC25C>.<7> done using Connection 6
+2026-12-03 19:34:03.968 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C6] event: client:connection_idle @0.043s
+2026-12-03 19:34:03.968 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C6:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.968 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C6:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.969 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] [C6] event: client:connection_idle @0.043s
+2026-12-03 19:34:03.969 Df NovaPlayer[27207:13c83] [com.apple.CFNetwork:Summary] Task <D439EF51-CDF8-40D7-8E7C-62A20DABC25C>.<7> summary for task success {transaction_duration_ms=89, response_status=200, connection=6, protocol="http/1.1", domain_lookup_duration_ms=0, connect_duration_ms=12, secure_connection_duration_ms=0, private_relay=false, request_start_ms=61, request_duration_ms=0, response_start_ms=88, response_duration_ms=0, request_bytes=220, request_throughput_kbps=97774, response_bytes=1686, response_throughput_kbps=36951, cache_hit=false}
+2026-12-03 19:34:03.969 Df NovaPlayer[27207:13c83] [com.apple.CFNetwork:Default] Task <D439EF51-CDF8-40D7-8E7C-62A20DABC25C>.<7> finished successfully
+2026-12-03 19:34:03.969 Df NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_protocol_socket_notify [C6:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.970 E  NovaPlayer[27207:13c8b] [com.apple.network:connection] nw_socket_set_connection_idle [C6:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.971 Df NovaPlayer[27207:13c8b] [com.apple.CFNetwork:Default] Task <D4654490-CAEC-4D03-9CE4-D4F7A6F232F3>.<8> sent request, body N 0
+2026-12-03 19:34:03.975 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Default] Task <F745D387-D2BD-4D24-A9ED-99D64365747B>.<9> received response, status 200 content K
+2026-12-03 19:34:03.976 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Default] Task <F745D387-D2BD-4D24-A9ED-99D64365747B>.<9> response ended
+2026-12-03 19:34:03.976 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Default] Task <F745D387-D2BD-4D24-A9ED-99D64365747B>.<9> done using Connection 1
+2026-12-03 19:34:03.976 Df NovaPlayer[27207:13c85] [com.apple.network:connection] [C1] event: client:connection_idle @0.070s
+2026-12-03 19:34:03.976 Df NovaPlayer[27207:13c85] [com.apple.network:connection] nw_protocol_socket_notify [C1:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.976 E  NovaPlayer[27207:13c85] [com.apple.network:connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.976 Df NovaPlayer[27207:13c85] [com.apple.network:connection] [C1] event: client:connection_idle @0.070s
+2026-12-03 19:34:03.977 Df NovaPlayer[27207:13c85] [com.apple.network:connection] nw_protocol_socket_notify [C1:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.977 Df NovaPlayer[27207:13c83] [com.apple.CFNetwork:Summary] Task <F745D387-D2BD-4D24-A9ED-99D64365747B>.<9> summary for task success {transaction_duration_ms=98, response_status=200, connection=1, reused=1, reused_after_ms=0, request_start_ms=76, request_duration_ms=0, response_start_ms=95, response_duration_ms=0, request_bytes=220, request_throughput_kbps=22540, response_bytes=1690, response_throughput_kbps=34577, cache_hit=false}
+2026-12-03 19:34:03.978 Df NovaPlayer[27207:13c83] [com.apple.CFNetwork:Default] Task <F745D387-D2BD-4D24-A9ED-99D64365747B>.<9> finished successfully
+2026-12-03 19:34:03.979 E  NovaPlayer[27207:13c85] [com.apple.network:connection] nw_socket_set_connection_idle [C1:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.990 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Default] Task <D4654490-CAEC-4D03-9CE4-D4F7A6F232F3>.<8> received response, status 200 content K
+2026-12-03 19:34:03.991 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Default] Task <D4654490-CAEC-4D03-9CE4-D4F7A6F232F3>.<8> response ended
+2026-12-03 19:34:03.991 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Default] Task <D4654490-CAEC-4D03-9CE4-D4F7A6F232F3>.<8> done using Connection 2
+2026-12-03 19:34:03.991 Df NovaPlayer[27207:13c85] [com.apple.network:connection] [C2] event: client:connection_idle @0.076s
+2026-12-03 19:34:03.992 Df NovaPlayer[27207:13c85] [com.apple.network:connection] nw_protocol_socket_notify [C2:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.992 E  NovaPlayer[27207:13c85] [com.apple.network:connection] nw_socket_set_connection_idle [C2:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.992 Df NovaPlayer[27207:13c85] [com.apple.network:connection] [C2] event: client:connection_idle @0.077s
+2026-12-03 19:34:03.993 Df NovaPlayer[27207:13c85] [com.apple.network:connection] nw_protocol_socket_notify [C2:2] nw_protocol_notification_type_connection_idle is true
+2026-12-03 19:34:03.993 E  NovaPlayer[27207:13c85] [com.apple.network:connection] nw_socket_set_connection_idle [C2:2] setsockopt SO_CONNECTION_IDLE failed [42: Protocol not available]
+2026-12-03 19:34:03.994 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Summary] Task <D4654490-CAEC-4D03-9CE4-D4F7A6F232F3>.<8> summary for task success {transaction_duration_ms=114, response_status=200, connection=2, reused=1, reused_after_ms=11, request_start_ms=91, request_duration_ms=0, response_start_ms=110, response_duration_ms=0, request_bytes=220, request_throughput_kbps=21743, response_bytes=1642, response_throughput_kbps=15939, cache_hit=false}
+2026-12-03 19:34:03.994 Df NovaPlayer[27207:13c85] [com.apple.CFNetwork:Default] Task <D4654490-CAEC-4D03-9CE4-D4F7A6F232F3>.<8> finished successfully
+2026-12-03 19:34:04.091 A  NovaPlayer[27207:13c83] (RunningBoardServices) didChangeInheritances

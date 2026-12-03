@@ -1,0 +1,8 @@
+Simulator: iPhone 17
+Xtream-Katalog geladen in 8 s (inkl. App-Start): (4000, 25000, 3000)
+Zweiter Start, Listen aus dem Zwischenspeicher: 3 s
+Live MPEG-TS: ('Sender 2', 4.4)
+Live HLS: ('Sender 2', 3.6)
+Film: ('Film 1 (2001)', 15.2, 50, 2, 2)
+M3U mit 60.000 Einträgen geladen in 11 s (inkl. App-Start)
+ERGEBNIS: alle Prüfungen bestanden
